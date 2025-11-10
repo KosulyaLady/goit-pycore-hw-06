@@ -4,7 +4,7 @@ from typing import List, Optional
 
 
 class Field:
-    """Базове поле запису."""
+    """Базове поле запису"""
     def __init__(self, value: str) -> None:
         self.value = value
 
@@ -13,7 +13,7 @@ class Field:
 
 
 class Name(Field):
-    """Поле імені (обовʼязкове)."""
+    """Поле імені"""
     pass
 
 
@@ -68,7 +68,7 @@ class Record:
 
 
 class AddressBook(UserDict):
-    """Книга контактів (словник імʼя -> Record)."""
+    """Книга контактів (словник імʼя -> Record)"""
 
     def add_record(self, record_item: Record) -> None:
         self.data[record_item.name.value] = record_item
@@ -105,7 +105,7 @@ if __name__ == "__main__":
 
         # Пошук конкретного телефону
         found_phone = john.find_phone("5555555555")
-        print(f"{john.name.value}: {found_phone}")  # 5555555555
+        print(f"{john.name.value}: {found_phone}")  #5555555555
 
     # Видалення запису Jane
     book.delete("Jane")
